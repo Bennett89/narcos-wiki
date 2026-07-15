@@ -1,0 +1,70 @@
+# NARCOS Life Wiki
+
+site_name: NARCOS Life Wiki
+site_description: The Complete Unofficial Wiki for NARCOS Life Arma Reforger RP Server
+site_url: https://bennett89.github.io/narcos-wiki
+repo_url: https://github.com/bennett89/narcos-wiki
+repo_name: bennett89/narcos-wiki
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tooltips
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/narcosliferp
+  generator: false
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+copyright: |
+  Unofficial community wiki for NARCOS Life Arma Reforger. Not affiliated with the official server.
+  Official wiki: <a href="https://wiki.narcosliferp.com">wiki.narcosliferp.com</a> |
+  Official site: <a href="https://narcosliferp.com">narcosliferp.com</a>
